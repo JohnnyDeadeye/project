@@ -1,0 +1,229 @@
+body{
+    margin: 0;
+    background-color: #F8F6F6;
+}
+header{
+    padding:  30px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+.link{
+    text-decoration: none;
+    font-size: x-large;
+    font-family: sans-serif;
+    color: #0732EF;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.one{
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+}
+.yes{
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+    text-align: center;
+    margin-left: 120px;
+}
+.puto{
+    display: block;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+.background{
+    width: 1000px;
+    position: absolute;
+    right: 5px;
+    margin-top: 20px;
+    z-index: -1;
+}
+.main{
+    padding: 30px 60px;
+    margin-left: 30px;
+}
+.top{
+    font-family: "Familjen Grotesk", sans-serif;
+    font-size: 75px;
+    color: #0732EF;
+}
+.textie{
+    width: 800px;
+    height: 250px;
+}
+.link:hover{
+    text-decoration: underline;
+}
+.button{
+    border: #0732EF 1px solid;
+    display: inline-block;
+    padding: 20px 70px;
+    border-radius: 100px;
+    a{
+         font-size: x-large;
+         font-family: sans-serif;
+         color: #0732EF;
+         text-decoration: none;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+}
+.card{
+    border: #0732EF 1px solid;
+    width: 550px;
+    margin-top: 170px;
+    padding: 10px 40px 40px 40px;
+    font-size: x-large;
+    color: #0732EF;
+    border-radius: 30px;
+    background-color: #F8F6F6;
+    .him{
+        font-size: 27px;
+        margin-bottom: 45px;
+        font-family: "Wix Madefor Text", sans-serif;
+    }
+    a{
+        font-size: 28px;
+        color: #0732EF;
+        font-family: "Wix Madefor Text", sans-serif;
+    }
+}
+.cards{
+    display: flex;
+    gap: 100px;
+    margin-bottom: 150px;
+}
+.main2{
+    background-color: #B0BBF2;
+    min-height: 800px;
+    padding: 30px 60px;
+    position: relative;
+}
+.tup{
+    font-size: 60px;
+}
+.top3{
+    font-size: x-large;
+    font-family: sans-serif;
+    color: #0732EF;
+    margin-bottom: 70px;
+}
+.context{
+    font-size: 29px;
+    color: #0732EF;
+    font-family: "Wix Madefor Text", sans-serif;
+}
+.contextarea{
+    width: 1030px;
+}
+.xilak{
+    width: 254px;
+    text-align: center;
+    margin-top: 170px;
+}
+.photo{
+    border-radius: 60px;
+    position: absolute;
+    right: 40px;
+    bottom: -315px;
+    animation: photoanimation linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+    z-index: 1;
+}
+
+@keyframes photoanimation {
+    from {
+        bottom: -550px;
+    }
+    to{
+        bottom: -315px;
+    }
+}
+
+.changed{
+    background-color: #0732EF;
+}
+.wassup{
+    color: #F8F6F6;
+}
+.boxie{
+    margin-top: 200px;
+}
+.asd{
+    border: #F8F6F6 solid 1px;
+    width: 254px;
+    text-align: center;
+    margin-top: 170px;
+    a{
+        color: white;
+    }
+}
+.cardie{
+    border: #F8F6F6 1px solid;
+    color: #F8F6F6;
+    background-color: #0732EF;
+    margin: 0px;
+    padding: 25px;
+    width: 700px;
+}
+.her{
+    font-size: 27px;
+    font-family: "Wix Madefor Text", sans-serif;
+}
+.cardies1{
+    display: flex;
+    margin: 50px;
+    gap: 30px;
+    margin-left: 250px;
+}
+.topsie{
+    font-weight: bold;
+    font-family: "Familjen Grotesk", sans-serif;
+}
+.cardies2{
+    display: flex;
+    gap: 30px;
+    margin-top: 100px;
+    flex-shrink: 0;
+}
+.trap{
+    color: #F8F6F6;
+    text-align: center;
+    margin-top: 150px;
+}
+.trip{
+    color: #F8F6F6;
+    margin: 20px;
+}
+.pe{
+    color: #F8F6F6;
+    font-size: xx-large;
+    font-family: "Familjen Grotesk", sans-serif;
+    font-weight: 900;
+    margin: 0;
+}
+.uno{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    text-align: center;
+}
+.fourpng{
+    width: 250px;
+    height: 230px;
+}
+.foboxies{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 220px;
+}
